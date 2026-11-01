@@ -1,0 +1,31 @@
+[build-system]
+requires = ["flit_core>=3.12,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "wred-jinja2"
+version = "0.1.0"
+description = "Async Jinja HTML templates for Wred with bounded rendering and composable decorators"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
+dependencies = ["wred>=0.14,<0.16", "Jinja2>=3.1.6,<4"]
+
+[project.urls]
+Repository = "https://github.com/wred-asgi/wred-jinja2"
+Documentation = "https://github.com/wred-asgi/wred-jinja2#readme"
+
+[project.optional-dependencies]
+test = ["pytest>=8", "pytest-asyncio>=0.24", "httpx>=0.27"]
+
+[tool.flit.sdist]
+include = ["tests/"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"
