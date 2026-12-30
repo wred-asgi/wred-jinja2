@@ -8,7 +8,7 @@ from functools import wraps
 
 from jinja2 import BaseLoader, Environment, FileSystemLoader, StrictUndefined
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __all__ = ["TemplateBusy", "TemplateTooLarge", "Templates"]
 
 

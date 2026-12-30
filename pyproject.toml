@@ -4,13 +4,13 @@ build-backend = "flit_core.buildapi"
 
 [project]
 name = "wred-jinja2"
-version = "0.1.0"
+version = "0.1.1"
 description = "Async Jinja HTML templates for Wred with bounded rendering and composable decorators"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "BSD-3-Clause"
 license-files = ["LICENSE"]
-dependencies = ["wred>=0.14,<0.16", "Jinja2>=3.1.6,<4"]
+dependencies = ["wred>=0.14,<0.17", "Jinja2>=3.1.6,<4"]
 
 [project.urls]
 Repository = "https://github.com/wred-asgi/wred-jinja2"

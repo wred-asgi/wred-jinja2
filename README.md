@@ -1,13 +1,13 @@
 # wred-jinja2
 
-Async Jinja HTML rendering for Wred 0.14–0.15, Python 3.11+.
+Async Jinja HTML rendering for Wred 0.14–0.16, Python 3.11+.
 Follows the [extension contract v1.1](https://github.com/wred-asgi/.github/blob/main/EXTENSIONS.md)
 without changes to Wred's core.
 
-From this checkout:
+Install from PyPI
 
 ```sh
-pip install '.[test]'
+pip install wred-jinja2
 ```
 
 ```python
